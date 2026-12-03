@@ -1,0 +1,7 @@
+
+https://beta.lmfdb.org/riemann-zeta-zeros/build_index/build_index.cc
+https://beta.lmfdb.org/riemann-zeta-zeros/build_index/sqlite-amalgamation-3071000.zip
+https://beta.lmfdb.org/riemann-zeta-zeros/build_index/sqlite3.c
+https://beta.lmfdb.org/riemann-zeta-zeros/build_index/sqlite3.h
+https://beta.lmfdb.org/riemann-zeta-zeros/index.db
+https://beta.lmfdb.org/riemann-zeta-zeros/README.dvi

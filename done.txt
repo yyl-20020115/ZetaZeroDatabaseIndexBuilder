@@ -1,0 +1,8 @@
+https://beta.lmfdb.org/riemann-zeta-zeros/build_index/sqlite-amalgamation-3071000.zip
+https://beta.lmfdb.org/riemann-zeta-zeros/build_index/sqlite3.c
+https://beta.lmfdb.org/riemann-zeta-zeros/README.dvi
+https://beta.lmfdb.org/riemann-zeta-zeros/build_index/sqlite3.h
+https://beta.lmfdb.org/riemann-zeta-zeros/examples/every_millionth_zero/print_every_million.py
+https://beta.lmfdb.org/riemann-zeta-zeros/examples/every_millionth_zero/platt_zeros.py
+https://beta.lmfdb.org/riemann-zeta-zeros/build_index/build_index.cc
+https://beta.lmfdb.org/riemann-zeta-zeros/index.db
